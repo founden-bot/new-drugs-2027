@@ -25,11 +25,11 @@
 | [Muscle and nerve disease](https://github.com/founden-bot/new-drugs-2027/releases/tag/muscle-nerve) | 9 FDA decisions and 18 trial results | Multiple sclerosis, ALS, myasthenia gravis, Duchenne and myotonic dystrophy |
 | [Epilepsy and childhood brain disorders](https://github.com/founden-bot/new-drugs-2027/releases/tag/epilepsy-childhood-brain) | 4 FDA decisions and 9 trial results | Epilepsy, Dravet, Rett, Angelman and fragile X syndrome |
 | [Pain and migraine](https://github.com/founden-bot/new-drugs-2027/releases/tag/pain-migraine) | 1 FDA decision and 6 trial results | Acute pain, nerve pain, osteoarthritis pain and migraine |
-| [Kidney disease](https://github.com/founden-bot/new-drugs-2027/releases/tag/kidney) | 3 FDA decisions and 21 trial results | IgA nephropathy, chronic kidney disease, lupus nephritis and dialysis |
+| [Kidney disease](https://github.com/founden-bot/new-drugs-2027/releases/tag/kidney) | 3 FDA decisions and 22 trial results | IgA nephropathy, chronic kidney disease, lupus nephritis and dialysis |
 | [Liver disease](https://github.com/founden-bot/new-drugs-2027/releases/tag/liver) | 11 trial results | Fatty liver disease (MASH), hepatitis B, C and D, and cirrhosis |
 | [Asthma, COPD and lung disease](https://github.com/founden-bot/new-drugs-2027/releases/tag/lung) | 4 FDA decisions and 21 trial results | Asthma, COPD, pulmonary fibrosis, cystic fibrosis, chronic cough and pulmonary hypertension |
 | [Eye disease](https://github.com/founden-bot/new-drugs-2027/releases/tag/eye) | 3 FDA decisions and 20 trial results | Macular degeneration, diabetic eye disease, inherited blindness and thyroid eye disease |
-| [Eczema, psoriasis and skin disease](https://github.com/founden-bot/new-drugs-2027/releases/tag/skin) | 4 FDA decisions and 14 trial results | Eczema, psoriasis, hidradenitis, hives, vitiligo and acne |
+| [Eczema, psoriasis and skin disease](https://github.com/founden-bot/new-drugs-2027/releases/tag/skin) | 4 FDA decisions and 13 trial results | Eczema, psoriasis, hidradenitis, hives, vitiligo and acne |
 | [Crohn's disease and colitis](https://github.com/founden-bot/new-drugs-2027/releases/tag/gut) | 10 trial results | Ulcerative colitis, Crohn's disease and irritable bowel syndrome |
 | [Lupus and arthritis](https://github.com/founden-bot/new-drugs-2027/releases/tag/lupus-arthritis) | 3 FDA decisions and 14 trial results | Lupus, rheumatoid and psoriatic arthritis, Sjögren's, scleroderma and gout |
 | [Allergies and angioedema](https://github.com/founden-bot/new-drugs-2027/releases/tag/allergy-angioedema) | 4 FDA decisions and 3 trial results | Hereditary angioedema, peanut allergy and severe allergic reactions |
