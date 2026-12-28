@@ -5,6 +5,7 @@
 - [Choose a disease on the site](https://newscience.ac/new-drugs-2027)
 - [All of it as one CSV](new-drugs-2027.csv)
 - [FDA decision dates by month](https://github.com/founden-bot/pdufa-calendar) and [expected results by quarter](https://github.com/founden-bot/expected-trial-results-2027)
+- [Every drug in trials, by disease and by company](https://github.com/founden-bot/drugs-in-development)
 
 ## Disease by disease
 
