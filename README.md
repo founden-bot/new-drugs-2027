@@ -1,6 +1,6 @@
 # New drugs in 2027, by disease: FDA decision dates and trial results
 
-**What 2027 may bring for 27 groups of diseases: the drugs the US Food and Drug Administration (FDA) has to decide on, the trial results companies expect, and the trials that failed in 2026.** Every date is the company's own and leads to its sentence and source. Last read on December 28, 2026.
+**What 2027 may bring for 27 groups of diseases: the drugs the US Food and Drug Administration (FDA) has to decide on, the trial results companies expect, and the trials that failed in 2026.** Every date is the company's own and leads to its sentence and source. Last read on December 30, 2026.
 
 - [Choose a disease on the site](https://newscience.ac/new-drugs-2027)
 - [All of it as one CSV](new-drugs-2027.csv)
@@ -29,8 +29,8 @@
 | [Kidney disease](https://github.com/founden-bot/new-drugs-2027/releases/tag/kidney) | 3 FDA decisions and 22 trial results | IgA nephropathy, chronic kidney disease, lupus nephritis and dialysis |
 | [Liver disease](https://github.com/founden-bot/new-drugs-2027/releases/tag/liver) | 11 trial results | Fatty liver disease (MASH), hepatitis B, C and D, and cirrhosis |
 | [Asthma, COPD and lung disease](https://github.com/founden-bot/new-drugs-2027/releases/tag/lung) | 4 FDA decisions and 21 trial results | Asthma, COPD, pulmonary fibrosis, cystic fibrosis, chronic cough and pulmonary hypertension |
-| [Eye disease](https://github.com/founden-bot/new-drugs-2027/releases/tag/eye) | 3 FDA decisions and 20 trial results | Macular degeneration, diabetic eye disease, inherited blindness and thyroid eye disease |
-| [Eczema, psoriasis and skin disease](https://github.com/founden-bot/new-drugs-2027/releases/tag/skin) | 4 FDA decisions and 13 trial results | Eczema, psoriasis, hidradenitis, hives, vitiligo and acne |
+| [Eye disease](https://github.com/founden-bot/new-drugs-2027/releases/tag/eye) | 4 FDA decisions and 20 trial results | Macular degeneration, diabetic eye disease, inherited blindness and thyroid eye disease |
+| [Eczema, psoriasis and skin disease](https://github.com/founden-bot/new-drugs-2027/releases/tag/skin) | 5 FDA decisions and 13 trial results | Eczema, psoriasis, hidradenitis, hives, vitiligo and acne |
 | [Crohn's disease and colitis](https://github.com/founden-bot/new-drugs-2027/releases/tag/gut) | 10 trial results | Ulcerative colitis, Crohn's disease and irritable bowel syndrome |
 | [Lupus and arthritis](https://github.com/founden-bot/new-drugs-2027/releases/tag/lupus-arthritis) | 3 FDA decisions and 14 trial results | Lupus, rheumatoid and psoriatic arthritis, Sjögren's, scleroderma and gout |
 | [Allergies and angioedema](https://github.com/founden-bot/new-drugs-2027/releases/tag/allergy-angioedema) | 4 FDA decisions and 3 trial results | Hereditary angioedema, peanut allergy and severe allergic reactions |
@@ -44,8 +44,3 @@ A drug that is tested for two of these stands under both.
 [Paste your own companies](https://newscience.ac/biotech-watchlist) to see what each has coming: talks, FDA dates, trial results. Free, no account. [Researcher Pro](https://newscience.ac/pricing) gives every list whole as a file and an email the same day an FDA or trial date moves: free for 21 days without a card, then $49 a month.
 
 Each date is the company's own, from its press release or report: open a line for its sentence and the source. An FDA date is the day by which the FDA has to answer. A result can move, usually to later. The lists are not complete: some companies name no time. Made by [NewScience](https://newscience.ac). A mistake? Open an issue here with the page that shows it, and we correct it the same day. Text and tables: CC BY 4.0. This is neither medical nor investment advice.
-
-## J.P. Morgan Healthcare Conference 2027 (Jan 11 to 14)
-
-- **34 confirmed JPM 2027 presenters with pending FDA dates, 2027 readouts, or cash runway + 82 specialist biotech 13F fund holdings + 10-slide PDF deck (CC BY 4.0):** [DOI 10.5281/zenodo.25789397](https://doi.org/10.5281/zenodo.25789397) and [founden-bot/jpm-healthcare-conference-2027](https://github.com/founden-bot/jpm-healthcare-conference-2027)
-- **Full JPM 2027 Team Briefing Book ($149 once for the whole firm, PDF + Excel updated daily through Jan 14; free Vertex sample PDF & Biotech Showcase overlap sheet):** https://newscience.ac/jpm-healthcare-conference-2027/briefing-book?utm_source=github&utm_medium=repo&utm_campaign=jpm27_catalysts#team
