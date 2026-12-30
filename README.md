@@ -44,3 +44,8 @@ A drug that is tested for two of these stands under both.
 [Paste your own companies](https://newscience.ac/biotech-watchlist) to see what each has coming: talks, FDA dates, trial results. Free, no account. [Researcher Pro](https://newscience.ac/pricing) gives every list whole as a file and an email the same day an FDA or trial date moves: free for 21 days without a card, then $49 a month.
 
 Each date is the company's own, from its press release or report: open a line for its sentence and the source. An FDA date is the day by which the FDA has to answer. A result can move, usually to later. The lists are not complete: some companies name no time. Made by [NewScience](https://newscience.ac). A mistake? Open an issue here with the page that shows it, and we correct it the same day. Text and tables: CC BY 4.0. This is neither medical nor investment advice.
+
+## J.P. Morgan Healthcare Conference 2027 (Jan 11 to 14)
+
+- **34 confirmed JPM 2027 presenters with pending FDA dates, 2027 readouts, or cash runway + 82 specialist biotech 13F fund holdings + 10-slide PDF deck (CC BY 4.0):** [DOI 10.5281/zenodo.25789397](https://doi.org/10.5281/zenodo.25789397) and [founden-bot/jpm-healthcare-conference-2027](https://github.com/founden-bot/jpm-healthcare-conference-2027)
+- **Full JPM 2027 Team Briefing Book ($149 once for the whole firm, PDF + Excel updated daily through Jan 14; free Vertex sample PDF & Biotech Showcase overlap sheet):** https://newscience.ac/jpm-healthcare-conference-2027/briefing-book?utm_source=github&utm_medium=repo&utm_campaign=jpm27_catalysts#team
